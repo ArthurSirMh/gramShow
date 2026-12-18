@@ -1,0 +1,124 @@
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: linear-gradient(135deg, #0f0c29 0%, #1e1338 50%, #241023 100%);
+}
+
+.ig-gradient {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.ig-text {
+    background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.glass-input {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: all 0.3s ease;
+}
+
+.glass-input:focus {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: #e6683c;
+    box-shadow: 0 0 0 3px rgba(220, 39, 67, 0.25);
+}
+
+/* انیمیشن دایره‌های نوری پس‌زمینه */
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(20px, -20px) scale(1.08);
+    }
+}
+
+.blob-1 {
+    animation: float 8s ease-in-out infinite;
+}
+
+.blob-2 {
+    animation: float 10s ease-in-out infinite reverse;
+}
+
+/* انیمیشن‌های بخش برند gramShow در دسکتاپ */
+@keyframes brand-float {
+
+    0%,
+    100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-16px) rotate(2deg);
+    }
+}
+
+@keyframes spin-slow {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse-glow {
+
+    0%,
+    100% {
+        opacity: 0.45;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.8;
+        transform: scale(1.12);
+    }
+}
+
+@keyframes badge-bob {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.brand-float {
+    animation: brand-float 5.5s ease-in-out infinite;
+}
+
+.spin-slow {
+    animation: spin-slow 18s linear infinite;
+}
+
+.pulse-glow {
+    animation: pulse-glow 4s ease-in-out infinite;
+}
+
+.badge-float-1 {
+    animation: badge-bob 4.5s ease-in-out infinite;
+}
+
+.badge-float-2 {
+    animation: badge-bob 5.2s ease-in-out infinite 1s;
+}
